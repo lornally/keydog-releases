@@ -14,6 +14,4 @@ Keydog（全键盘脑图 + 日记 + 便签 + 待办）发布仓库。Windows / L
 - iOS：App Store 发布。
 - 格式库开源：https://github.com/lornally/teadog
 
-桌面版不开源。
-
 隐私：不收集个人信息，不联网传输数据，所有文件存储在本地 / iCloud。
